@@ -6,6 +6,9 @@
   ![[Pasted image 20250709123012.png]]
   e.g. 
   ![[Pasted image 20250709122703.png]]
+#### fetch vs axios
+![[Pasted image 20260131231440.png]]
+![[Pasted image 20260131231900.png]]
 
 ## Authentication
 Before get into Authentication, let's understand some jargons

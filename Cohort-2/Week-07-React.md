@@ -53,6 +53,7 @@ The benefit of this is, we can define the *atom (state)* outside the components,
 like here, C3 & C4 can directly access the count state variable, only C3 & C4 will re-renders.
 ![[Pasted image 20260111130722.png]]
 ![[Pasted image 20260111131636.png]]
+![[Pasted image 20260126192047.png]]
 docs: https://recoiljs.org/docs/introduction/getting-started
 ![[Pasted image 20260111131921.png]]
 **key**: unique key uniquely identify the atom
@@ -76,7 +77,13 @@ Now if you see below code:
 Here we took both *count & setCount*. But as *count* is getting updated in *Buttons* component, it will re-render the *Buttons* too (can check console log ), so we can modify the code like below:
 ![[Pasted image 20260111135919.png]]
 Here we only took the *setCount* and when we are calling the *setCount* by passing the arrow function, it is automatically getting *count* and as *count* is not getting updated in *Buttons* component, they won't re-render.
-**Selector**:
+**Selector**: It is basically *useMemo* in Recoil.
+![[Pasted image 20260126095729.png]]
+![[Pasted image 20260126100021.png]]
 ![[Pasted image 20260114212545.png]]
 read selector documentation https://recoiljs.org/docs/basic-tutorial/selectors
-1:02:15
+![[Pasted image 20260126102453.png]]
+**Asynchronous Data Queries**: When yhe default value of our atom is comming from server or any asynchronous function then we need to use this. (In normal state variables we were using the *useEffect* hook.)
+![[Pasted image 20260126103955.png]]
+read Asynchronous Data Queries documentation (Guides/Asynchronous Data Queries)
+![[Pasted image 20260126191618.png]]
